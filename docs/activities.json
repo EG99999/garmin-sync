@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-11-29T01:59:48Z",
+  "updatedAt": "2026-11-29T11:48:43Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25234002187",
+      "date": "2026-11-29",
+      "startTimeLocal": "2026-11-29T10:20:09",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Chiari - Coach - Lungo facile 18 km",
+      "durationMin": 102.6,
+      "calories": 1521,
+      "distanceKm": 18.0,
+      "avgHr": 135,
+      "maxHr": 147,
+      "avgSpeedKmh": 10.5,
+      "maxSpeedKmh": 14.3,
+      "elevationGainM": 39,
+      "elevationLossM": 44,
+      "aerobicTrainingEffect": 3.7,
+      "anaerobicTrainingEffect": 0.0,
+      "trainingLoad": 142,
+      "avgPowerW": 355,
+      "maxPowerW": 514,
+      "avgCadence": 160,
+      "maxCadence": 168,
+      "steps": 16342
+    },
     {
       "garminId": "25217887770",
       "date": "2026-11-27",
