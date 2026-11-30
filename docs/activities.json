@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-11-30T02:40:30Z",
+  "updatedAt": "2026-11-30T13:25:14Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25241797914",
+      "date": "2026-11-30",
+      "startTimeLocal": "2026-11-30T06:49:50",
+      "type": "indoor_cardio",
+      "eventType": "uncategorized",
+      "name": "Cardio",
+      "durationMin": 16.0,
+      "calories": 49,
+      "distanceKm": null,
+      "avgHr": 73,
+      "maxHr": 92,
+      "avgSpeedKmh": null,
+      "maxSpeedKmh": null,
+      "elevationGainM": null,
+      "elevationLossM": null,
+      "aerobicTrainingEffect": 0.0,
+      "anaerobicTrainingEffect": 0.0,
+      "trainingLoad": 1,
+      "avgPowerW": null,
+      "maxPowerW": null,
+      "avgCadence": null,
+      "maxCadence": null,
+      "steps": null
+    },
     {
       "garminId": "25234002187",
       "date": "2026-11-29",
