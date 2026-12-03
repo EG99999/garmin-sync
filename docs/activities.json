@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-02T02:07:19Z",
+  "updatedAt": "2026-12-03T02:01:29Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25267952619",
+      "date": "2026-12-02",
+      "startTimeLocal": "2026-12-02T13:19:19",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Brescia - Coach - Corsa media 75'",
+      "durationMin": 75.0,
+      "calories": 1078,
+      "distanceKm": 13.09,
+      "avgHr": 135,
+      "maxHr": 153,
+      "avgSpeedKmh": 10.5,
+      "maxSpeedKmh": 16.1,
+      "elevationGainM": 63,
+      "elevationLossM": 58,
+      "aerobicTrainingEffect": 3.3,
+      "anaerobicTrainingEffect": 0.0,
+      "trainingLoad": 105,
+      "avgPowerW": 355,
+      "maxPowerW": 561,
+      "avgCadence": 156,
+      "maxCadence": 214,
+      "steps": 11728
+    },
     {
       "garminId": "25256339655",
       "date": "2026-12-01",
