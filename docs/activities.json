@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-12T02:23:34Z",
+  "updatedAt": "2026-12-12T17:59:27Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25369428466",
+      "date": "2026-12-12",
+      "startTimeLocal": "2026-12-12T08:30:32",
+      "type": "indoor_cycling",
+      "eventType": "uncategorized",
+      "name": "Ciclomulino sweet spot 3x10'",
+      "durationMin": 52.0,
+      "calories": 407,
+      "distanceKm": 22.57,
+      "avgHr": 107,
+      "maxHr": 138,
+      "avgSpeedKmh": 26.0,
+      "maxSpeedKmh": 50.1,
+      "elevationGainM": null,
+      "elevationLossM": null,
+      "aerobicTrainingEffect": null,
+      "anaerobicTrainingEffect": null,
+      "trainingLoad": null,
+      "avgPowerW": 130,
+      "maxPowerW": 349,
+      "avgCadence": null,
+      "maxCadence": null,
+      "steps": null
+    },
     {
       "garminId": "25360650785",
       "date": "2026-12-11",
