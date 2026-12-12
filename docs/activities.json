@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-11T09:09:22Z",
+  "updatedAt": "2026-12-12T02:23:34Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25360650785",
+      "date": "2026-12-11",
+      "startTimeLocal": "2026-12-11T10:19:03",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Chiari - Coach - Corsa facile 35'",
+      "durationMin": 35.0,
+      "calories": 508,
+      "distanceKm": 6.06,
+      "avgHr": 136,
+      "maxHr": 152,
+      "avgSpeedKmh": 10.4,
+      "maxSpeedKmh": 12.5,
+      "elevationGainM": 35,
+      "elevationLossM": 27,
+      "aerobicTrainingEffect": 2.7,
+      "anaerobicTrainingEffect": 0.0,
+      "trainingLoad": 61,
+      "avgPowerW": 355,
+      "maxPowerW": 499,
+      "avgCadence": 158,
+      "maxCadence": 166,
+      "steps": 5500
+    },
     {
       "garminId": "25352466170",
       "date": "2026-12-10",
