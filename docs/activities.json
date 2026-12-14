@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-13T07:30:17Z",
+  "updatedAt": "2026-12-14T00:47:00Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25379391111",
+      "date": "2026-12-13",
+      "startTimeLocal": "2026-12-13T07:19:28",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Chiari - Coach - Lungo 22 km con finale a",
+      "durationMin": 106.1,
+      "calories": 1645,
+      "distanceKm": 22.01,
+      "avgHr": 131,
+      "maxHr": 147,
+      "avgSpeedKmh": 12.4,
+      "maxSpeedKmh": 14.1,
+      "elevationGainM": 49,
+      "elevationLossM": 58,
+      "aerobicTrainingEffect": 4.2,
+      "anaerobicTrainingEffect": 0.0,
+      "trainingLoad": 194,
+      "avgPowerW": 412,
+      "maxPowerW": 574,
+      "avgCadence": 169,
+      "maxCadence": 179,
+      "steps": 17880
+    },
     {
       "garminId": "25369428466",
       "date": "2026-12-12",
