@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-17T09:39:52Z",
+  "updatedAt": "2026-12-17T17:53:28Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25425625554",
+      "date": "2026-12-17",
+      "startTimeLocal": "2026-12-17T16:39:53",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Chiari - Coach - Corsa con 5x3' soglia",
+      "durationMin": 33.5,
+      "calories": 515,
+      "distanceKm": 6.54,
+      "avgHr": 141,
+      "maxHr": 176,
+      "avgSpeedKmh": 11.7,
+      "maxSpeedKmh": 17.9,
+      "elevationGainM": 24,
+      "elevationLossM": 22,
+      "aerobicTrainingEffect": 3.1,
+      "anaerobicTrainingEffect": 0.1,
+      "trainingLoad": 88,
+      "avgPowerW": 383,
+      "maxPowerW": 642,
+      "avgCadence": 154,
+      "maxCadence": 179,
+      "steps": 5214
+    },
     {
       "garminId": "25407579788",
       "date": "2026-12-15",
