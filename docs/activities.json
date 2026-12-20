@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-20T04:50:29Z",
+  "updatedAt": "2026-12-20T12:01:06Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25451594303",
+      "date": "2026-12-20",
+      "startTimeLocal": "2026-12-20T09:41:13",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Chiari - Coach - Corsa 23 km da casa",
+      "durationMin": 132.4,
+      "calories": 1949,
+      "distanceKm": 23.0,
+      "avgHr": 144,
+      "maxHr": 164,
+      "avgSpeedKmh": 10.4,
+      "maxSpeedKmh": 12.7,
+      "elevationGainM": 49,
+      "elevationLossM": 58,
+      "aerobicTrainingEffect": 4.1,
+      "anaerobicTrainingEffect": 0.0,
+      "trainingLoad": 181,
+      "avgPowerW": 348,
+      "maxPowerW": 489,
+      "avgCadence": 160,
+      "maxCadence": 169,
+      "steps": 21164
+    },
     {
       "garminId": "25440844754",
       "date": "2026-12-19",
