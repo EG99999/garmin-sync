@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-21T14:58:44Z",
+  "updatedAt": "2026-12-21T22:33:36Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25466947775",
+      "date": "2026-12-21",
+      "startTimeLocal": "2026-12-21T21:05:15",
+      "type": "lap_swimming",
+      "eventType": "uncategorized",
+      "name": "Piscina",
+      "durationMin": 67.1,
+      "calories": 676,
+      "distanceKm": 2.5,
+      "avgHr": 118,
+      "maxHr": 150,
+      "avgSpeedKmh": 3.3,
+      "maxSpeedKmh": 4.4,
+      "elevationGainM": null,
+      "elevationLossM": null,
+      "aerobicTrainingEffect": 2.4,
+      "anaerobicTrainingEffect": 0.5,
+      "trainingLoad": 54,
+      "avgPowerW": null,
+      "maxPowerW": null,
+      "avgCadence": null,
+      "maxCadence": null,
+      "steps": null
+    },
     {
       "garminId": "25462506629",
       "date": "2026-12-21",
