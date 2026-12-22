@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-22T06:37:10Z",
+  "updatedAt": "2026-12-22T16:40:54Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25473041175",
+      "date": "2026-12-22",
+      "startTimeLocal": "2026-12-22T13:43:04",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Brescia - Coach - Corsa progressiva 48'",
+      "durationMin": 46.0,
+      "calories": 601,
+      "distanceKm": 7.62,
+      "avgHr": 128,
+      "maxHr": 157,
+      "avgSpeedKmh": 9.9,
+      "maxSpeedKmh": 22.9,
+      "elevationGainM": 37,
+      "elevationLossM": 34,
+      "aerobicTrainingEffect": 2.7,
+      "anaerobicTrainingEffect": 0.5,
+      "trainingLoad": 66,
+      "avgPowerW": 324,
+      "maxPowerW": 743,
+      "avgCadence": 149,
+      "maxCadence": 225,
+      "steps": 6918
+    },
     {
       "garminId": "25469409417",
       "date": "2026-12-22",
