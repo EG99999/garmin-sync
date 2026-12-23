@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-23T13:37:04Z",
+  "updatedAt": "2026-12-23T20:37:25Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25485120886",
+      "date": "2026-12-23",
+      "startTimeLocal": "2026-12-23T16:24:22",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Brescia - Coach - Corsa facile 40'",
+      "durationMin": 40.0,
+      "calories": 583,
+      "distanceKm": 7.2,
+      "avgHr": 133,
+      "maxHr": 155,
+      "avgSpeedKmh": 10.8,
+      "maxSpeedKmh": 17.8,
+      "elevationGainM": 30,
+      "elevationLossM": 31,
+      "aerobicTrainingEffect": 2.8,
+      "anaerobicTrainingEffect": 0.3,
+      "trainingLoad": 72,
+      "avgPowerW": 364,
+      "maxPowerW": 628,
+      "avgCadence": 158,
+      "maxCadence": 236,
+      "steps": 6288
+    },
     {
       "garminId": "25477328896",
       "date": "2026-12-22",
