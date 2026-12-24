@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-24T10:10:17Z",
+  "updatedAt": "2026-12-24T18:40:44Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25492737920",
+      "date": "2026-12-24",
+      "startTimeLocal": "2026-12-24T12:17:58",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Brescia - Coach - Corsa con 3x6' tempo",
+      "durationMin": 39.3,
+      "calories": 609,
+      "distanceKm": 7.47,
+      "avgHr": 146,
+      "maxHr": 174,
+      "avgSpeedKmh": 11.4,
+      "maxSpeedKmh": 17.2,
+      "elevationGainM": 39,
+      "elevationLossM": 33,
+      "aerobicTrainingEffect": 3.2,
+      "anaerobicTrainingEffect": 0.5,
+      "trainingLoad": 111,
+      "avgPowerW": 373,
+      "maxPowerW": 673,
+      "avgCadence": 155,
+      "maxCadence": 225,
+      "steps": 6154
+    },
     {
       "garminId": "25485120886",
       "date": "2026-12-23",
