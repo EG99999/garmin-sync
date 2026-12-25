@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-25T01:15:54Z",
+  "updatedAt": "2026-12-25T10:19:41Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25499291090",
+      "date": "2026-12-25",
+      "startTimeLocal": "2026-12-25T09:12:52",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Chiari - Coach - Natale: corsa facile 40'",
+      "durationMin": 40.0,
+      "calories": 632,
+      "distanceKm": 7.41,
+      "avgHr": 146,
+      "maxHr": 172,
+      "avgSpeedKmh": 11.1,
+      "maxSpeedKmh": 12.6,
+      "elevationGainM": 17,
+      "elevationLossM": 18,
+      "aerobicTrainingEffect": 3.1,
+      "anaerobicTrainingEffect": 0.0,
+      "trainingLoad": 95,
+      "avgPowerW": 369,
+      "maxPowerW": 526,
+      "avgCadence": 163,
+      "maxCadence": 234,
+      "steps": 6506
+    },
     {
       "garminId": "25492737920",
       "date": "2026-12-24",
