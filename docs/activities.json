@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-27T05:33:55Z",
+  "updatedAt": "2026-12-27T13:02:38Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25520139954",
+      "date": "2026-12-27",
+      "startTimeLocal": "2026-12-27T11:10:50",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Chiari - Coach - Test 10 km a ritmo mezza",
+      "durationMin": 70.2,
+      "calories": 1088,
+      "distanceKm": 13.0,
+      "avgHr": 142,
+      "maxHr": 173,
+      "avgSpeedKmh": 11.1,
+      "maxSpeedKmh": 19.0,
+      "elevationGainM": 22,
+      "elevationLossM": 22,
+      "aerobicTrainingEffect": 3.7,
+      "anaerobicTrainingEffect": 0.4,
+      "trainingLoad": 145,
+      "avgPowerW": 374,
+      "maxPowerW": 643,
+      "avgCadence": 162,
+      "maxCadence": 187,
+      "steps": 11390
+    },
     {
       "garminId": "25499291090",
       "date": "2026-12-25",
