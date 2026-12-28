@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-28T11:14:27Z",
+  "updatedAt": "2026-12-28T22:20:38Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25533416970",
+      "date": "2026-12-28",
+      "startTimeLocal": "2026-12-28T15:19:25",
+      "type": "indoor_cycling",
+      "eventType": "uncategorized",
+      "name": "Ciclomulino z2 40'",
+      "durationMin": 40.0,
+      "calories": 290,
+      "distanceKm": 17.4,
+      "avgHr": 117,
+      "maxHr": 143,
+      "avgSpeedKmh": 26.1,
+      "maxSpeedKmh": 43.7,
+      "elevationGainM": null,
+      "elevationLossM": null,
+      "aerobicTrainingEffect": null,
+      "anaerobicTrainingEffect": null,
+      "trainingLoad": null,
+      "avgPowerW": 121,
+      "maxPowerW": 324,
+      "avgCadence": null,
+      "maxCadence": null,
+      "steps": null
+    },
     {
       "garminId": "25520139954",
       "date": "2026-12-27",
