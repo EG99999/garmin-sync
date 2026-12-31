@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-31T14:21:45Z",
+  "updatedAt": "2026-12-31T21:20:27Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25569439146",
+      "date": "2026-12-31",
+      "startTimeLocal": "2026-12-31T16:56:53",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Barcelona - Coach - Corsa con 6x3' soglia",
+      "durationMin": 42.3,
+      "calories": 691,
+      "distanceKm": 8.25,
+      "avgHr": 148,
+      "maxHr": 170,
+      "avgSpeedKmh": 11.7,
+      "maxSpeedKmh": 22.7,
+      "elevationGainM": 40,
+      "elevationLossM": 55,
+      "aerobicTrainingEffect": 3.6,
+      "anaerobicTrainingEffect": 1.0,
+      "trainingLoad": 145,
+      "avgPowerW": 401,
+      "maxPowerW": 783,
+      "avgCadence": 155,
+      "maxCadence": 182,
+      "steps": 6588
+    },
     {
       "garminId": "25552753572",
       "date": "2026-12-30",
