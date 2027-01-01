@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2027-01-01T06:40:31Z",
+  "updatedAt": "2027-01-01T17:17:57Z",
   "fetchWindowDays": 14,
   "activities": [
+    {
+      "garminId": "25578262552",
+      "date": "2027-01-01",
+      "startTimeLocal": "2027-01-01T16:16:26",
+      "type": "running",
+      "eventType": "uncategorized",
+      "name": "Barcelona - Coach - Corsa facile 45'",
+      "durationMin": 40.9,
+      "calories": 561,
+      "distanceKm": 6.93,
+      "avgHr": 128,
+      "maxHr": 148,
+      "avgSpeedKmh": 10.2,
+      "maxSpeedKmh": 14.4,
+      "elevationGainM": 31,
+      "elevationLossM": 30,
+      "aerobicTrainingEffect": 2.6,
+      "anaerobicTrainingEffect": 0.0,
+      "trainingLoad": 57,
+      "avgPowerW": 360,
+      "maxPowerW": 567,
+      "avgCadence": 147,
+      "maxCadence": 175,
+      "steps": 6112
+    },
     {
       "garminId": "25569439146",
       "date": "2026-12-31",
